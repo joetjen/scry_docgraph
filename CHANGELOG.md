@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+### Changed
+
+- Licensed under the Apache License 2.0 (`Apache-2.0`); it was MIT.
+
 ### Added
 
 - The `document` + `graph` composite kind -- a real fused executor,
